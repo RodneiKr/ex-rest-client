@@ -1,6 +1,5 @@
 package org.kr.exrestclient.desafio.usuario;
 
-import feign.Response;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -19,9 +18,6 @@ public class UsuarioController {
     @ResponseStatus(HttpStatus.OK)
     @GetMapping("/todos")
     public @ResponseBody List<UsuarioDto> getByAll() {
-        System.out.println("/usuario/todos");
         return this.usuarioClientFeign.getTodos();
     }
-
-
 }

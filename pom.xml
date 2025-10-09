@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>org.kr</groupId>
-	<artifactId>exrestclient</artifactId>
+	<artifactId>ex-rest-client</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>ex-rest-client</name>
 	<description>Demo project for Spring Boot Cloud</description>
